@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web App Prompt Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Web App Prompt Generator</h1>
+            <p>Generate detailed prompts for creating web applications</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <h2>Application Details</h2>
+                <form id="promptForm">
+                    <div class="form-group">
+                        <label for="appType">Application Type:</label>
+                        <select id="appType" name="appType">
+                            <option value="web-app">Web Application</option>
+                            <option value="mobile-app">Mobile Application</option>
+                            <option value="dashboard">Dashboard</option>
+                            <option value="ecommerce">E-commerce Site</option>
+                            <option value="blog">Blog</option>
+                            <option value="portfolio">Portfolio</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appPurpose">Purpose:</label>
+                        <input type="text" id="appPurpose" name="appPurpose" placeholder="e.g., E-commerce platform, Social network, Task manager">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="targetAudience">Target Audience:</label>
+                        <input type="text" id="targetAudience" name="targetAudience" placeholder="e.g., General public, Developers, Students">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="features">Key Features (comma separated):</label>
+                        <input type="text" id="features" name="features" placeholder="e.g., User authentication, Payment processing, Real-time chat">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="techStack">Technology Stack:</label>
+                        <input type="text" id="techStack" name="techStack" placeholder="e.g., React, Node.js, MongoDB">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="designStyle">Design Style:</label>
+                        <select id="designStyle" name="designStyle">
+                            <option value="modern">Modern</option>
+                            <option value="minimalist">Minimalist</option>
+                            <option value="futuristic">Futuristic</option>
+                            <option value="classic">Classic</option>
+                            <option value="vintage">Vintage</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" id="generateBtn">Generate Prompt</button>
+                </form>
+            </div>
+
+            <div class="output-section">
+                <h2>Generated Prompt</h2>
+                <div class="prompt-output">
+                    <pre id="generatedPrompt"></pre>
+                    <button id="copyBtn">Copy to Clipboard</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Web App Prompt Generator &copy; 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

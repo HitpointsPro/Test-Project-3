@@ -1,0 +1,4 @@
+# Requirements for Web App Prompt Generator
+
+# No external Python dependencies needed for this project
+# The application is purely frontend (HTML/CSS/JS) with a simple Python setup script
